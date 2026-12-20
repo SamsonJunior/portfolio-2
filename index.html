@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Julius Samson Yaji – Web Developer in Karu, Nasarawa State</title>
+<meta name="description" content="Julius Samson Yaji is a web developer and Computer Science graduate of Nasarawa State University, Keffi. See his projects and get in touch.">
+<meta name="theme-color" content="#16133f" id="tc">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Julius Samson Yaji – Web Developer">
+<meta property="og:description" content="Websites and web apps for businesses, schools and communities. Based in Gitata, Karu LGA, Nasarawa State, Nigeria.">
+<meta property="og:image" content="editor.jpg">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script src="site.js"></script>
+<script>document.documentElement.dataset.theme=(typeof ME!=="undefined"&&ME.theme)||"royal"</script>
+</head>
+<body>
+<noscript>Please turn on JavaScript to view this portfolio.</noscript>
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav" id="top"><div class="w nav-in">
+  <a class="logo" href="#top" id="logo">JY</a>
+  <button class="burger" id="burger" aria-expanded="false" aria-controls="menu">Menu</button>
+  <nav id="menu" aria-label="Main"><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#services">Services</a><a class="navcta" href="#contact">Contact me</a></nav>
+</div></header>
+<main id="main">
+<section class="hero"><div class="w hero-in">
+  <div class="hero-text">
+    <span class="pill" id="hLoc"></span>
+    <h1>Hi, I am <span class="grad" id="hName"></span>.</h1>
+    <p class="role" id="hTitle"></p>
+    <p class="lead" id="hTag"></p>
+    <div class="btns"><a class="btn pri" href="#projects">View my projects</a><a class="btn ghost" id="hWa" target="_blank" rel="noopener">Chat on WhatsApp</a></div>
+    <ul class="social" id="social"></ul>
+  </div>
+  <div class="hero-photo"><div class="ring"><img id="hPhoto" alt="" width="600" height="600"></div></div>
+</div></section>
+
+<section class="sec" id="about"><div class="w"><div class="head"><span class="eyebrow">About me</span><h2>A developer building for the community</h2></div>
+  <div class="about-grid"><div class="about-text" id="aboutText"></div>
+  <ul class="facts" id="facts"></ul></div></div></section>
+
+<section class="sec alt" id="skills"><div class="w"><div class="head"><span class="eyebrow">Skills</span><h2>Tools I work with</h2></div><div class="skills" id="skillList"></div></div></section>
+
+<section class="sec" id="projects"><div class="w"><div class="head"><span class="eyebrow">Projects</span><h2>Some of my work</h2><p>Live websites and projects I have built.</p></div><div class="projects" id="projList"></div></div></section>
+
+<section class="sec alt" id="experience"><div class="w"><div class="head"><span class="eyebrow">Experience</span><h2>What I do beyond code</h2></div><div class="exps" id="expList"></div></div></section>
+
+<section class="sec" id="services"><div class="w"><div class="head"><span class="eyebrow">Services</span><h2>What I can build for you</h2></div><div class="services" id="svcList"></div></div></section>
+
+<section class="sec cta-sec"><div class="w"><div class="cta"><div><h2>Have a website or app in mind?</h2><p>Tell me what you need. I will reply with how I can help.</p></div><a class="btn pri" href="#contact">Start a conversation</a></div></div></section>
+
+<section class="sec" id="contact"><div class="w"><div class="head"><span class="eyebrow">Contact</span><h2>Let us work together</h2><p>Send a message, or reach me directly.</p></div>
+  <div class="contact-grid"><div class="ways" id="ways"></div>
+  <form class="form" id="cf"><label for="n">Your name</label><input id="n" autocomplete="name" required>
+  <label for="e">Your email or phone</label><input id="e" required>
+  <label for="m">What do you need?</label><textarea id="m" required></textarea>
+  <input type="checkbox" id="bc" tabindex="-1" autocomplete="off" style="display:none" aria-hidden="true">
+  <button class="btn pri" type="submit">Send message</button><p id="note" role="status" aria-live="polite"></p></form></div></div></section>
+</main>
+<dialog id="dlg" aria-labelledby="dTitle"><div class="dbox"><button class="dclose" id="dClose" aria-label="Close">×</button><span class="ptag" id="dTag"></span><h3 id="dTitle"></h3><p id="dDesc"></p><ul class="dlist" id="dList"></ul><div class="chips" id="dStack"></div><div class="plinks" id="dLinks"></div></div></dialog>
+<footer><div class="w foot"><span id="copy"></span><a href="#top">Back to top ↑</a></div></footer>
+<script src="app.js"></script>
+</body></html>
