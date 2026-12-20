@@ -26,15 +26,13 @@ const ABOUT=[
 ];
 const SKILLS=[
   {group:"Front end",items:["HTML5","CSS3","JavaScript","Responsive design"]},
-  {group:"Back end and data",items:["Node.js","Firebase / Firestore","SQLite and Turso"]},
-  {group:"Mobile",items:["Flutter"]},
   {group:"Tools and hosting",items:["Git and GitHub","VS Code","Vercel","Render"]},
   {group:"AI-assisted development",items:["Vibe coding","Working with AI tools"]}
 ];
 const SERVICES=[
   {t:"Business and school websites",d:"Clear, professional websites that explain who you are and make it easy for customers or parents to contact you."},
   {t:"Community and news platforms",d:"Websites where a community can read news, find businesses, jobs and events, and send in their own updates."},
-  {t:"Web apps with a database",d:"Sign-in, forms and saved data using Firebase or Node.js, for example directories, booking and management systems."},
+  {t:"Web apps with a database",d:"Sign-in, forms and saved data using Firebase, for example directories, booking and management systems."},
   {t:"Fixing and improving sites",d:"Broken pages, slow loading, poor phone layouts or an outdated design. I can repair it and tidy it up."}
 ];
 // To show a real screenshot on a project card, save the image next to index.html and add  img:"gitatamirror.png"  to that project.
