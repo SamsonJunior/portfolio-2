@@ -113,8 +113,9 @@ dialog::backdrop{background:rgba(10,8,30,.6);backdrop-filter:blur(3px)}
 .exp h3{font-size:1.2rem;margin:4px 0 6px}.exp p{margin:0;color:var(--muted)}
 @media (max-width:420px){.exp{padding:20px 16px;gap:12px}}
 
-/* menu items behave like the "Start a conversation" button: lift, glow and orange fill when touched */
+/* menu items lift smoothly when touched, with no colour. Only "Contact me" stays orange. */
 #menu a,.burger{transition:transform .18s ease,box-shadow .18s ease,background .18s ease,color .18s ease,border-color .18s ease}
-#menu a:hover,#menu a:focus-visible,#menu a:active,#menu a.touch{transform:translateY(-3px);background:linear-gradient(90deg,var(--acc),color-mix(in srgb,var(--acc) 70%,var(--acc2)));color:var(--acci);box-shadow:0 10px 26px var(--glow)}
-.burger:hover,.burger:active,.burger.touch{transform:translateY(-2px);background:linear-gradient(90deg,var(--acc),color-mix(in srgb,var(--acc) 70%,var(--acc2)));color:var(--acci);border-color:transparent;box-shadow:0 10px 26px var(--glow)}
+#menu a:hover,#menu a:focus-visible,#menu a:active,#menu a.touch{transform:translateY(-3px);background:rgba(255,255,255,.12);color:#fff;box-shadow:0 10px 24px rgba(0,0,0,.28)}
+#menu a.navcta:hover,#menu a.navcta:focus-visible,#menu a.navcta:active,#menu a.navcta.touch{background:var(--acc);color:var(--acci);box-shadow:0 10px 26px var(--glow)}
+.burger:hover,.burger:active,.burger.touch{transform:translateY(-2px);background:rgba(255,255,255,.12);box-shadow:0 10px 24px rgba(0,0,0,.28)}
 @media (prefers-reduced-motion:reduce){#menu a,.burger{transition:none}#menu a:hover,#menu a:active,#menu a.touch,.burger:hover,.burger.touch{transform:none}}
