@@ -12,7 +12,7 @@ const ME={
   phone:"09159329638",
   whatsapp:"2349159329638",
   email:"yajijuliussamson247@gmail.com",
-  github:"https://github.com/SamsonJunior",
+  github:"",
   linkedin:"",
   facebook:"https://www.facebook.com/profile.php?id=61584163517576",
   cv:"Julius-Samson-Yaji-CV.pdf",
@@ -37,7 +37,7 @@ const SERVICES=[
 ];
 // To show a real screenshot on a project card, save the image next to index.html and add  img:"gitatamirror.png"  to that project.
 const PROJECTS=[
-  {name:"GitataHub",more:["News, jobs, businesses, properties and events in one place","Covers Gitata, Karu, Mararaba and Nyanya","Firebase and Firestore database behind the pages","Custom logo, banner and icons, hosted on Vercel","Built using AI-assisted (vibe) coding"],tag:"Community platform",desc:"A community platform that brings together news, jobs, businesses, properties and events for Gitata, Karu, Mararaba and Nyanya. Built using AI-assisted (vibe) coding.",stack:["HTML","CSS","JavaScript","Firebase","Vibe coding","Vercel"],live:"https://gitatahub.vercel.app",code:"https://github.com/SamsonJunior/Gitatahub"}
+  {name:"GitataHub",more:["News, jobs, businesses, properties and events in one place","Covers Gitata, Karu, Mararaba and Nyanya","Firebase and Firestore database behind the pages","Custom logo, banner and icons, hosted on Vercel","Built using AI-assisted (vibe) coding"],tag:"Community platform",desc:"A community platform that brings together news, jobs, businesses, properties and events for Gitata, Karu, Mararaba and Nyanya. Built using AI-assisted (vibe) coding.",stack:["HTML","CSS","JavaScript","Firebase","Vibe coding","Vercel"],live:"https://gitatahub.vercel.app",code:""}
 ];
 const EXPERIENCE=[
   {role:"Page Manager",org:"Gitata Mirror (Facebook page)",desc:"Manages the Gitata Mirror Facebook page, which shares local news and updates with the Gitata and Karu community.",link:ME.facebook,linkText:"Visit the page"}

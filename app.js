@@ -39,8 +39,19 @@ ld.textContent=JSON.stringify({"@context":"https://schema.org","@type":"Person",
 document.head.appendChild(ld);
 // menu
 const burger=$("burger"),menu=$("menu");
-burger.addEventListener("click",()=>{const o=menu.classList.toggle("open");burger.setAttribute("aria-expanded",o)});
-menu.addEventListener("click",e=>{if(e.target.tagName==="A"){menu.classList.remove("open");burger.setAttribute("aria-expanded","false")}});
+const calm=window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches;
+function dance(el){
+  if(calm)return;
+  el.classList.remove("dance");void el.offsetWidth;el.classList.add("dance");
+  el.addEventListener("animationend",()=>el.classList.remove("dance"),{once:true});
+}
+burger.addEventListener("click",()=>{dance(burger);const o=menu.classList.toggle("open");burger.setAttribute("aria-expanded",o)});
+menu.addEventListener("click",e=>{
+  const a=e.target.closest("a");if(!a)return;
+  dance(a);
+  setTimeout(()=>{menu.classList.remove("open");burger.setAttribute("aria-expanded","false")},calm?0:520);
+});
+$("logo").addEventListener("click",()=>dance($("logo")));
 // reveal on scroll
 const els=document.querySelectorAll(".rv");
 if("IntersectionObserver" in window){const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add("in");io.unobserve(x.target)}}),{threshold:.12});els.forEach(e=>io.observe(e))}else els.forEach(e=>e.classList.add("in"));

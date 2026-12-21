@@ -112,3 +112,18 @@ dialog::backdrop{background:rgba(10,8,30,.6);backdrop-filter:blur(3px)}
 .expdot{flex:none;width:14px;height:14px;border-radius:50%;margin-top:8px;background:linear-gradient(135deg,var(--acc),var(--acc2))}
 .exp h3{font-size:1.2rem;margin:4px 0 6px}.exp p{margin:0;color:var(--muted)}
 @media (max-width:420px){.exp{padding:20px 16px;gap:12px}}
+
+/* menu dance: a short, gentle wiggle when a menu item is clicked */
+@keyframes dance{
+  0%{transform:translateY(0) rotate(0) scale(1)}
+  14%{transform:translateY(-7px) rotate(-6deg) scale(1.08)}
+  28%{transform:translateY(0) rotate(5deg) scale(1.04)}
+  42%{transform:translateY(-5px) rotate(-4deg) scale(1.06)}
+  56%{transform:translateY(0) rotate(3deg) scale(1.02)}
+  72%{transform:translateY(-2px) rotate(-1.5deg) scale(1.02)}
+  100%{transform:translateY(0) rotate(0) scale(1)}
+}
+.dance{animation:dance .65s cubic-bezier(.36,.07,.19,.97) both;transform-origin:center}
+#menu a.dance{background:rgba(255,255,255,.16);color:#fff}
+#menu a.navcta.dance{background:var(--acc);box-shadow:0 8px 22px var(--glow)}
+@media (prefers-reduced-motion:reduce){.dance{animation:none}}
