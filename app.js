@@ -45,13 +45,14 @@ function dance(el){
   el.classList.remove("dance");void el.offsetWidth;el.classList.add("dance");
   el.addEventListener("animationend",()=>el.classList.remove("dance"),{once:true});
 }
-burger.addEventListener("click",()=>{dance(burger);const o=menu.classList.toggle("open");burger.setAttribute("aria-expanded",o)});
+burger.addEventListener("click",e=>{if(e.detail===0)dance(burger);const o=menu.classList.toggle("open");burger.setAttribute("aria-expanded",o)});
 menu.addEventListener("click",e=>{
   const a=e.target.closest("a");if(!a)return;
-  dance(a);
-  setTimeout(()=>{menu.classList.remove("open");burger.setAttribute("aria-expanded","false")},calm?0:850);
+  if(e.detail===0)dance(a);
+  setTimeout(()=>{menu.classList.remove("open");burger.setAttribute("aria-expanded","false")},calm?0:800);
 });
-$("logo").addEventListener("click",()=>dance($("logo")));
+menu.addEventListener("pointerdown",e=>{const l=e.target.closest("a");if(l)dance(l)});
+burger.addEventListener("pointerdown",()=>dance(burger));
 // reveal on scroll
 const els=document.querySelectorAll(".rv");
 if("IntersectionObserver" in window){const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add("in");io.unobserve(x.target)}}),{threshold:.12});els.forEach(e=>io.observe(e))}else els.forEach(e=>e.classList.add("in"));
