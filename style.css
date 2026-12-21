@@ -113,17 +113,8 @@ dialog::backdrop{background:rgba(10,8,30,.6);backdrop-filter:blur(3px)}
 .exp h3{font-size:1.2rem;margin:4px 0 6px}.exp p{margin:0;color:var(--muted)}
 @media (max-width:420px){.exp{padding:20px 16px;gap:12px}}
 
-/* menu shake: a quick side-to-side shake when a menu item is touched */
-@keyframes menushake{
-  0%{transform:translateX(0) rotate(0)}
-  10%{transform:translateX(-8px) rotate(-3deg)}
-  20%{transform:translateX(8px) rotate(3deg)}
-  30%{transform:translateX(-7px) rotate(-2.5deg)}
-  40%{transform:translateX(7px) rotate(2.5deg)}
-  50%{transform:translateX(-5px) rotate(-1.5deg)}
-  60%{transform:translateX(5px) rotate(1.5deg)}
-  75%{transform:translateX(-2px) rotate(-.5deg)}
-  100%{transform:translateX(0) rotate(0)}
-}
-.dance{animation:menushake .8s ease-in-out both;transform-origin:center}
-@media (prefers-reduced-motion:reduce){.dance{animation:none}}
+/* menu items behave like the "Start a conversation" button: lift, glow and orange fill when touched */
+#menu a,.burger{transition:transform .18s ease,box-shadow .18s ease,background .18s ease,color .18s ease,border-color .18s ease}
+#menu a:hover,#menu a:focus-visible,#menu a:active,#menu a.touch{transform:translateY(-3px);background:linear-gradient(90deg,var(--acc),color-mix(in srgb,var(--acc) 70%,var(--acc2)));color:var(--acci);box-shadow:0 10px 26px var(--glow)}
+.burger:hover,.burger:active,.burger.touch{transform:translateY(-2px);background:linear-gradient(90deg,var(--acc),color-mix(in srgb,var(--acc) 70%,var(--acc2)));color:var(--acci);border-color:transparent;box-shadow:0 10px 26px var(--glow)}
+@media (prefers-reduced-motion:reduce){#menu a,.burger{transition:none}#menu a:hover,#menu a:active,#menu a.touch,.burger:hover,.burger.touch{transform:none}}
