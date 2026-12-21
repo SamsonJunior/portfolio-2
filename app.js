@@ -49,7 +49,7 @@ burger.addEventListener("click",()=>{dance(burger);const o=menu.classList.toggle
 menu.addEventListener("click",e=>{
   const a=e.target.closest("a");if(!a)return;
   dance(a);
-  setTimeout(()=>{menu.classList.remove("open");burger.setAttribute("aria-expanded","false")},calm?0:520);
+  setTimeout(()=>{menu.classList.remove("open");burger.setAttribute("aria-expanded","false")},calm?0:850);
 });
 $("logo").addEventListener("click",()=>dance($("logo")));
 // reveal on scroll
